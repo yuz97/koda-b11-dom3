@@ -1,9 +1,9 @@
 const table = document.createElement("table");
 table.setAttribute("class", "tbl");
 
-for (let i = 0; i < 7; i++) {
+for (let i = 0; i < 5; i++) {
   const tr = document.createElement("tr");
-  for (let j = 0; j < 7; j++) {
+  for (let j = 0; j < 5; j++) {
     const td = document.createElement("td");
     if ((i + j) % 2 == 0) {
       td.classList.add("black-board");
